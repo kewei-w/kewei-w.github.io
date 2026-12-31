@@ -9,7 +9,7 @@ venue: 'Zenodo'
 paperurl: 'https://doi.org/10.5281/zenodo.23942828'
 citation: 'Mutch, C., Tavella, C., Wei, K., Arjmand, A., Sartori, P., Bourquin, A., Ferré, M., Calian, D., Filimonova, M., Grimaldi, A., Briseville-Fertin, O., Clérice, T., & Vlachou-Efstathiou, M. (2026). TranscriboQuest2026 - Medieval Latin Script - Demon and Saints dataset [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.23942828'
 ---
-Collaborative dataset produced within the TranscriboQuest 2026 annotation project. It gathers transcribed and segmented pages from seven medieval manuscripts, dated between the 9th and the 15th centuries, in Latin, Old/Middle French and Middle High German. In total, it comprises 1,316 annotated lines and 41,556 characters, with layout segmentation (main text zones, drop capitals, marginal text, numbering).
+Collaborative dataset produced within the TranscriboQuest 2026 annotation project.
 
 **My role:** annotator.
 
